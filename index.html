@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <h2>⚡ Dashboard</h2>
+        </div>
+
+        <nav class="nav">
+            <ul>
+                <li><a href="#" class="active">📊 Analytics</a></li>
+                <li><a href="#">💬 Messages</a></li>
+                <li><a href="#">⚙️ Settings</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+
+        <!-- Topbar -->
+        <header class="topbar">
+            <div class="search">
+                <input type="text" placeholder="Search...">
+            </div>
+
+            <!-- FIXED ID -->
+            <button id="themeToggle">🌙</button>
+        </header>
+
+        <!-- Cards -->
+        <section class="cards">
+            <div class="card">
+                <h3>Users</h3>
+                <p id="users">Loading...</p>
+            </div>
+
+            <div class="card">
+                <h3>Revenue</h3>
+                <p>$18,240</p>
+            </div>
+
+            <div class="card">
+                <h3>Growth</h3>
+                <p>+24%</p>
+            </div>
+        </section>
+
+        <!-- Charts -->
+        <section class="charts">
+            <div class="chart">
+                <canvas id="lineChart"></canvas>
+            </div>
+
+            <div class="chart">
+                <canvas id="barChart"></canvas>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
